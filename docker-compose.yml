@@ -30,7 +30,7 @@ services:
   app:
     build:
       context: ./
-      dockerfile: Dockerfile.multistage
+      dockerfile: Containerfile.multistage
     container_name: dotnovi-app
     environment:
       NODE_ENV: production

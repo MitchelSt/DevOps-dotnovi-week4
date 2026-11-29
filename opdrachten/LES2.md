@@ -96,8 +96,8 @@ docker run hello-world
 ### Stap 2: Kopieer Dockerfile
 
 ```bash
-# Kopieer Dockerfile naar dotNOVI-app root
-cp Dockerfile ../../../dotNOVI-app/
+# Kopieer Containerfile naar dotNOVI-app root
+cp Containerfile ../../../dotNOVI-app/
 cp .dockerignore ../../../dotNOVI-app/
 ```
 
@@ -151,7 +151,7 @@ docker exec dotnovi-app env | grep DATABASE_URL
 Maak een Dockerfile in de root van je dotNOVI-project.
 
 ```bash
-# 1. Maak een Dockerfile met de volgende instructies:
+# 1. Maak een Containerfile met de volgende instructies:
 #    - Base image: node:20-alpine
 #    - WORKDIR /app
 #    - Kopieer package.json eerst, dan npm install, dan code
@@ -161,8 +161,8 @@ Maak een Dockerfile in de root van je dotNOVI-project.
 # 2. Vergeet ook een .dockerignore aan te maken:
 #    node_modules, .git, *.md, .env
 
-# 3. Controleer je Dockerfile
-cat Dockerfile
+# 3. Controleer je Containerfile
+cat Containerfile
 ```
 
 **Tip:** Waarom package.json apart kopiëren? → Layer caching! Dependencies worden alleen opnieuw geïnstalleerd als package.json verandert.
