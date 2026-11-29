@@ -44,5 +44,5 @@ build
 
 # Other
 docker-compose.yml
-Containerfile
-Containerfile.multistage
+Dockerfile
+Dockerfile.multistage

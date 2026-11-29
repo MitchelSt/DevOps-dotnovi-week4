@@ -1,4 +1,4 @@
-# Single-stage Containerfile for dotNOVI application
+# Single-stage Dockerfile for dotNOVI application
 # This is the student version for Learning Docker
 
 FROM node:20-alpine

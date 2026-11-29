@@ -49,15 +49,15 @@ Docker Compose is een tool voor het definiëren en runnen van multi-container Do
 Herschrijf je Dockerfile als multi-stage build en vergelijk het resultaat.
 
 ```bash
-# 1. Maak Containerfile.multistage met twee stages:
+# 1. Maak Dockerfile.multistage met twee stages:
 #    Stage 1 (builder): npm ci met alle dependencies
 #    Stage 2 (production): kopieer alleen wat nodig is
 
-# 2. Build single-stage (huidige Containerfile)
-docker build -t dotnovi:single -f Containerfile .
+# 2. Build single-stage (huidige Dockerfile)
+docker build -t dotnovi:single -f Dockerfile .
 
 # 3. Build multi-stage
-docker build -t dotnovi:multi -f Containerfile.multistage .
+docker build -t dotnovi:multi -f Dockerfile.multistage .
 
 # 4. Vergelijk image sizes
 docker images | grep dotnovi
@@ -75,7 +75,7 @@ Zet de volledige stack op met Docker Compose: backend + database.
 
 ```bash
 # 1. Maak docker-compose.yml met twee services:
-#    - app: build from Containerfile, poort 3000
+#    - app: build from Dockerfile, poort 3000
 #    - postgres: postgres:18-alpine met credentials
 
 # 2. Voeg een volume toe voor database persistentie
